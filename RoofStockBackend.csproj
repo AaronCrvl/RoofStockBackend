@@ -22,4 +22,8 @@
     <Folder Include="Database\Dados\Objetos\Interfaces\" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Compile Remove="RoofStockBackend.Tests/**" />
+  </ItemGroup>
+
 </Project>

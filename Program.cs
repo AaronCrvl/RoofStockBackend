@@ -5,9 +5,9 @@ using Microsoft.IdentityModel.Tokens;
 using Microsoft.OpenApi.Models;
 using RoofStockBackend.Contextos;
 using RoofStockBackend.Database.Dados.Objetos;
-using RoofStockBackend.Modelos.DTO.Movimentação_Estoque;
+using RoofStockBackend.Modelos.DTO.MovimentaÃ§Ã£o_Estoque;
 using RoofStockBackend.Services;
-using RoofStockBackend.Serviços;
+using RoofStockBackend.ServiÃ§os;
 using RoofStockBackend.Validadores;
 using System.Text;
 
@@ -42,7 +42,7 @@ builder.Services.AddScoped<IValidator<ItemFechamentoEstoque>, VldrItemFechamento
 builder.Services.AddEndpointsApiExplorer();
 //builder.Services.AddSwaggerGen(c =>
 //{
-//    c.SwaggerDoc("v1", new() { Title = "RoofStock´s API", Version = "v1" });
+//    c.SwaggerDoc("v1", new() { Title = "RoofStockï¿½s API", Version = "v1" });
 
 //    // Define the OAuth2.0 scheme that's in use (i.e., Implicit Flow)
 //    c.AddSecurityDefinition("Bearer", new OpenApiSecurityScheme

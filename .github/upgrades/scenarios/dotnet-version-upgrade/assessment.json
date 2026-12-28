@@ -1,0 +1,413 @@
+{
+  "assessmentRevision": "99e1ba49-7ca4-4e32-9a98-cd3413e70e35",
+  "settings": {
+    "components": {
+      "code": true,
+      "binaries": false
+    },
+    "targetId": "net10.0",
+    "targetDisplayName": ".NETCoreApp,Version=v10.0"
+  },
+  "analysisStartTime": "2026-12-28T11:26:51.0981067Z",
+  "analysisEndTime": "2026-12-28T11:26:56.6322973Z",
+  "privacyModeHelpUrl": "https://go.microsoft.com/fwlink/?linkid=2270980",
+  "stats": {
+    "summary": {
+      "projects": 1,
+      "issues": 5,
+      "incidents": 11,
+      "effort": 11
+    },
+    "charts": {
+      "severity": {
+        "Mandatory": 7,
+        "Optional": 0,
+        "Potential": 4,
+        "Information": 0
+      },
+      "category": {
+        "NuGet": 3,
+        "Project": 1,
+        "Api": 7
+      }
+    }
+  },
+  "projects": [
+    {
+      "path": "RoofStockBackend.csproj",
+      "startingProject": true,
+      "issues": 4,
+      "storyPoints": 11,
+      "properties": {
+        "appName": "RoofStockBackend",
+        "projectKind": "AspNetCore",
+        "frameworks": [
+          "net8.0"
+        ],
+        "languages": [
+          "C#"
+        ],
+        "tools": [
+          "MSBuild"
+        ],
+        "isSdkStyle": true,
+        "isTestProject": false,
+        "numberOfFiles": 72,
+        "numberOfCodeFiles": 68,
+        "linesTotal": 8988,
+        "linesOfCode": 4936,
+        "totalApiScanned": 5604,
+        "minLinesOfCodeToChange": 7,
+        "maxLinesOfCodeToChange": 7
+      },
+      "ruleInstances": [
+        {
+          "incidentId": "350f6a14-521c-4db9-93c5-ef7353f34e71",
+          "ruleId": "NuGet.0002",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.15\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16",
+              "protected": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.15\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16"
+            },
+            "kind": "File",
+            "path": "RoofStockBackend.csproj",
+            "snippet": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.15\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16",
+            "protectedSnippet": "Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.15\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.AspNetCore.Authentication.JwtBearer, and replace with new package Microsoft.AspNetCore.Authentication.JwtBearer 10.0.16",
+            "label": "Microsoft.AspNetCore.Authentication.JwtBearer 8.0.15",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageVersion": "8.0.15",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "73987d9a-5677-4a04-a838-530376fdf96f",
+          "ruleId": "NuGet.0002",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.16",
+              "protected": "Microsoft.EntityFrameworkCore, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.16"
+            },
+            "kind": "File",
+            "path": "RoofStockBackend.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.16",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore, and replace with new package Microsoft.EntityFrameworkCore 10.0.16",
+            "label": "Microsoft.EntityFrameworkCore 9.0.3",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore",
+              "PackageVersion": "9.0.3",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "5437b9b2-6853-4ab4-97f1-47d18b4fb976",
+          "ruleId": "NuGet.0002",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Microsoft.EntityFrameworkCore.SqlServer, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.16",
+              "protected": "Microsoft.EntityFrameworkCore.SqlServer, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.16"
+            },
+            "kind": "File",
+            "path": "RoofStockBackend.csproj",
+            "snippet": "Microsoft.EntityFrameworkCore.SqlServer, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.16",
+            "protectedSnippet": "Microsoft.EntityFrameworkCore.SqlServer, 9.0.3\n\nRecomenda\u00E7\u00E3o:\n\nRemove Microsoft.EntityFrameworkCore.SqlServer, and replace with new package Microsoft.EntityFrameworkCore.SqlServer 10.0.16",
+            "label": "Microsoft.EntityFrameworkCore.SqlServer 9.0.3",
+            "properties": {
+              "PackageId": "Microsoft.EntityFrameworkCore.SqlServer",
+              "PackageVersion": "9.0.3",
+              "PackageNewVersion": "10.0.16",
+              "PackageReplacements": null
+            }
+          }
+        },
+        {
+          "incidentId": "13a70ff3-fdf4-40e8-b291-4bda69f42a05",
+          "ruleId": "Project.0002",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "Estrutura de destino atual: net8.0\nEstrutura de destino recomendada: net10.0",
+              "protected": "Estrutura de destino atual: net8.0\nEstrutura de destino recomendada: net10.0"
+            },
+            "kind": "File",
+            "path": "RoofStockBackend.csproj",
+            "snippet": "Estrutura de destino atual: net8.0\nEstrutura de destino recomendada: net10.0",
+            "protectedSnippet": "Estrutura de destino atual: net8.0\nEstrutura de destino recomendada: net10.0",
+            "properties": {
+              "CurrentTargetFramework": "net8.0",
+              "RecommendedTargetFramework": "net10.0"
+            }
+          }
+        },
+        {
+          "incidentId": "13979ba9-11bd-480c-8e58-b800cb3a5dbe",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new JwtSecurityTokenHandler().WriteToken(token);",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler"
+            },
+            "kind": "File",
+            "path": "Servi\u00E7os/SrvcAutenticacao.cs",
+            "snippet": "return new JwtSecurityTokenHandler().WriteToken(token);",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler",
+            "properties": {
+              "CharCount": "2049"
+            },
+            "line": 57,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "d4741120-1561-457a-a1b2-4eade0e24bbf",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new JwtSecurityTokenHandler().WriteToken(token);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor"
+            },
+            "kind": "File",
+            "path": "Servi\u00E7os/SrvcAutenticacao.cs",
+            "snippet": "return new JwtSecurityTokenHandler().WriteToken(token);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.#ctor",
+            "properties": {
+              "CharCount": "2049"
+            },
+            "line": 57,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "825e061b-48a1-4f33-9198-875e557d3dbb",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "return new JwtSecurityTokenHandler().WriteToken(token);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)"
+            },
+            "kind": "File",
+            "path": "Servi\u00E7os/SrvcAutenticacao.cs",
+            "snippet": "return new JwtSecurityTokenHandler().WriteToken(token);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityTokenHandler.WriteToken(Microsoft.IdentityModel.Tokens.SecurityToken)",
+            "properties": {
+              "CharCount": "2049"
+            },
+            "line": 57,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "9416b10a-cc99-4563-b60a-3856a151d7cf",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var token = new JwtSecurityToken(\n                //issuer: \u0022localhost\u0022,\n                //audience: \u0022audience1\u0022,\n                claims: claims,\n                expires: DateTime.Now.AddMinutes(60),\n                signingCredentials: creds);",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityToken"
+            },
+            "kind": "File",
+            "path": "Servi\u00E7os/SrvcAutenticacao.cs",
+            "snippet": "var token = new JwtSecurityToken(\n                //issuer: \u0022localhost\u0022,\n                //audience: \u0022audience1\u0022,\n                claims: claims,\n                expires: DateTime.Now.AddMinutes(60),\n                signingCredentials: creds);",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityToken",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtSecurityToken",
+            "properties": {
+              "CharCount": "2049"
+            },
+            "line": 50,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "cff5d8fa-641c-469a-b0d7-8b74f3e469bc",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var token = new JwtSecurityToken(\n                //issuer: \u0022localhost\u0022,\n                //audience: \u0022audience1\u0022,\n                claims: claims,\n                expires: DateTime.Now.AddMinutes(60),\n                signingCredentials: creds);",
+              "protected": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityToken.#ctor(System.String,System.String,System.Collections.Generic.IEnumerable{System.Security.Claims.Claim},System.Nullable{System.DateTime},System.Nullable{System.DateTime},Microsoft.IdentityModel.Tokens.SigningCredentials)"
+            },
+            "kind": "File",
+            "path": "Servi\u00E7os/SrvcAutenticacao.cs",
+            "snippet": "var token = new JwtSecurityToken(\n                //issuer: \u0022localhost\u0022,\n                //audience: \u0022audience1\u0022,\n                claims: claims,\n                expires: DateTime.Now.AddMinutes(60),\n                signingCredentials: creds);",
+            "protectedSnippet": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityToken.#ctor(System.String,System.String,System.Collections.Generic.IEnumerable{System.Security.Claims.Claim},System.Nullable{System.DateTime},System.Nullable{System.DateTime},Microsoft.IdentityModel.Tokens.SigningCredentials)",
+            "label": "M:System.IdentityModel.Tokens.Jwt.JwtSecurityToken.#ctor(System.String,System.String,System.Collections.Generic.IEnumerable{System.Security.Claims.Claim},System.Nullable{System.DateTime},System.Nullable{System.DateTime},Microsoft.IdentityModel.Tokens.SigningCredentials)",
+            "properties": {
+              "CharCount": "2049"
+            },
+            "line": 50,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "0749c505-72a4-452a-9c0f-f8df45878a1f",
+          "ruleId": "Api.0001",
+          "description": "API is unavailable in net8.0 ",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "var claims = new[]\n                        {\n                new Claim(JwtRegisteredClaimNames.Name, loginDto.login),\n            };",
+              "protected": "T:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames"
+            },
+            "kind": "File",
+            "path": "Servi\u00E7os/SrvcAutenticacao.cs",
+            "snippet": "var claims = new[]\n                        {\n                new Claim(JwtRegisteredClaimNames.Name, loginDto.login),\n            };",
+            "protectedSnippet": "T:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames",
+            "label": "T:System.IdentityModel.Tokens.Jwt.JwtRegisteredClaimNames",
+            "properties": {
+              "CharCount": "2049"
+            },
+            "line": 42,
+            "column": 12
+          }
+        },
+        {
+          "incidentId": "322647c4-02dc-4006-8733-fa7926d30ec3",
+          "ruleId": "Api.0002",
+          "description": "API is available in package Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6. Add package reference to Microsoft.AspNetCore.Authentication.JwtBearer, 8.0.6",
+          "projectPath": "RoofStockBackend.csproj",
+          "state": "Active",
+          "location": {
+            "snippetModel": {
+              "unrestricted": "opt.TokenValidationParameters = new Microsoft.IdentityModel.Tokens.TokenValidationParameters\n    {\n        //ValidIssuer = \u0022localhost\u0022,\n        ValidateIssuer = false,\n        ValidateAudience = false,       \n        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(\u0022your_super_secret_keyyour_superyour_\u0022))\n    };",
+              "protected": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters"
+            },
+            "kind": "File",
+            "path": "Program.cs",
+            "snippet": "opt.TokenValidationParameters = new Microsoft.IdentityModel.Tokens.TokenValidationParameters\n    {\n        //ValidIssuer = \u0022localhost\u0022,\n        ValidateIssuer = false,\n        ValidateAudience = false,       \n        IssuerSigningKey = new SymmetricSecurityKey(Encoding.UTF8.GetBytes(\u0022your_super_secret_keyyour_superyour_\u0022))\n    };",
+            "protectedSnippet": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters",
+            "label": "P:Microsoft.AspNetCore.Authentication.JwtBearer.JwtBearerOptions.TokenValidationParameters",
+            "properties": {
+              "PackageId": "Microsoft.AspNetCore.Authentication.JwtBearer",
+              "PackageNewVersion": "8.0.6",
+              "CharCount": "4375"
+            },
+            "line": 77,
+            "column": 4
+          }
+        }
+      ],
+      "features": [
+        {
+          "featureId": "IdentityModel",
+          "incidents": [
+            "0749c505-72a4-452a-9c0f-f8df45878a1f",
+            "cff5d8fa-641c-469a-b0d7-8b74f3e469bc",
+            "9416b10a-cc99-4563-b60a-3856a151d7cf",
+            "825e061b-48a1-4f33-9198-875e557d3dbb",
+            "d4741120-1561-457a-a1b2-4eade0e24bbf",
+            "13979ba9-11bd-480c-8e58-b800cb3a5dbe"
+          ]
+        }
+      ]
+    }
+  ],
+  "rules": {
+    "NuGet.0002": {
+      "id": "NuGet.0002",
+      "isFeature": false,
+      "description": "A atualiza\u00E7\u00E3o do pacote NuGet \u00E9 recomendada para a estrutura de destino selecionada.\n\nRecomenda-se que os pacotes padr\u00E3o do .NET tenham vers\u00F5es correspondentes \u00E0 vers\u00E3o do .NET que o projeto se destina.\n\nAlguns outros pacotes tamb\u00E9m s\u00E3o conhecidos por funcionar melhor para as estruturas de destino selecionadas.",
+      "label": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262530",
+          "isCustom": false
+        }
+      ]
+    },
+    "Project.0002": {
+      "id": "Project.0002",
+      "isFeature": false,
+      "description": "A estrutura de destino do projeto precisa ser alterada para a nova estrutura de destino que voc\u00EA selecionou para essa atualiza\u00E7\u00E3o.\n\nDurante a atualiza\u00E7\u00E3o, a estrutura de destino ser\u00E1 ajustada para a plataforma correspondente, quando aplic\u00E1vel. Em alguns casos, o projeto ter\u00E1 v\u00E1rias estruturas de destino ap\u00F3s\u00A0a atualiza\u00E7\u00E3o se estiver usando recursos que agora t\u00EAm suas pr\u00F3prias plataformas nas estruturas modernas do .NET (Windows, iOS, Android etc.).",
+      "label": "As estruturas de destino do projeto precisam ser alteradas",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Vis\u00E3o geral da portabilidade do .NET Framework para o .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265227",
+          "isCustom": false
+        },
+        {
+          "title": "SDKs do projeto .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2265226",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0001": {
+      "id": "Api.0001",
+      "isFeature": false,
+      "description": "A API \u00E9 incompat\u00EDvel em n\u00EDvel bin\u00E1rio com a vers\u00E3o selecionada do .NET: isso afeta os bin\u00E1rios existentes, muitas vezes exigindo recompila\u00E7\u00E3o, porque a API foi alterada de uma forma que impede o carregamento ou a execu\u00E7\u00E3o de bin\u00E1rios mais antigos.",
+      "label": "Bin\u00E1rio incompat\u00EDvel com a vers\u00E3o selecionada do .NET",
+      "severity": "Mandatory",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Altera\u00E7\u00F5es interruptivas no .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "Api.0002": {
+      "id": "Api.0002",
+      "isFeature": false,
+      "description": "A API \u00E9 incompat\u00EDvel com a origem para a vers\u00E3o selecionada do .NET: ela exige altera\u00E7\u00F5es de c\u00F3digo para ser compilada com sucesso ao ser direcionada para uma nova vers\u00E3o, como remover APIs obsoletas ou alterar assinaturas de m\u00E9todo.",
+      "label": "Origem incompat\u00EDvel com a vers\u00E3o selecionada do .NET",
+      "severity": "Potential",
+      "effort": 1,
+      "links": [
+        {
+          "title": "Altera\u00E7\u00F5es interruptivas no .NET",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2262679",
+          "isCustom": false
+        }
+      ]
+    },
+    "IdentityModel": {
+      "id": "IdentityModel",
+      "isFeature": false,
+      "description": "Windows Identity Foundation (WIF), SAML, and claims-based authentication APIs that have been replaced by modern identity libraries. WIF was the original identity framework for .NET Framework. Migrate to Microsoft.IdentityModel.* packages (modern identity stack).",
+      "label": "IdentityModel \u0026 Claims-based Security",
+      "severity": "Mandatory",
+      "effort": 4,
+      "links": [
+        {
+          "title": "Microsoft.IdentityModel packages",
+          "url": "https://go.microsoft.com/fwlink/?linkid=2341614",
+          "isCustom": false
+        }
+      ]
+    }
+  }
+}
