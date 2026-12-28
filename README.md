@@ -29,7 +29,13 @@ O projeto segue uma arquitetura em camadas, onde cada camada possui uma responsa
 - Contexto (Contexto): Gerencia a interação com o banco de dados utilizando o Entity Framework Core.
 
 ### 🧪 Testes
-Testes unitários com xUnit e FluentValidation.TestHelper no projeto `RoofStockBackend.Tests`, começando pela validação dos itens de movimentação de estoque (item válido, quantidade zerada e cortesias acima da quantidade). Para rodar: `dotnet test`.
+Testes unitários com xUnit e FluentValidation.TestHelper no projeto `RoofStockBackend.Tests`. São 29 testes, com 100% de cobertura na camada de Validadores: Estoque, Produto, Movimentação, Item de Movimentação, Fechamento e Item de Fechamento. Para rodar: `dotnet test`.
+
+Cobertura dos validadores:
+
+![Testes e cobertura dos validadores](assets/testes/testes-validadores-cobertura.png)
+
+Primeiros testes, no item de movimentação:
 
 ![Testes do item de movimentação passando](assets/testes/testes-item-movimentacao.png)
 
