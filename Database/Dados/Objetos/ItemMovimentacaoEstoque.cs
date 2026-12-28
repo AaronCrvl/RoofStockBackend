@@ -121,6 +121,15 @@ namespace RoofStockBackend.Database.Dados.Objetos
             this.QUEBRAS = 0;
             this.IN_PROCESSADO = false;
         }
+
+        public ItemMovimentacaoEstoque(int idMovimentacao, int idProduto, int qnMovimentacao, int cortesiasm, int quebras)
+        {
+            this.ID_MOVIMENTACAO = idMovimentacao;
+            this.ID_PRODUTO = idProduto;
+            this.QN_MOVIMENTACAO = qnMovimentacao;
+            this.CORTESIAS = cortesiasm;
+            this.QUEBRAS = quebras;
+        }
         #endregion
 
         public static ItemMovimentacaoEstoque ConvertDtoToBDObject(ItemMovimentacaoEstoqueDto item)

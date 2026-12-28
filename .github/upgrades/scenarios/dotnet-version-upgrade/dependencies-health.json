@@ -1,0 +1,1719 @@
+{
+  "packageGovernance": {
+    "totalDistinctPackages": 55,
+    "totalVersionDriftInstances": 0,
+    "targetFramework": "net10.0",
+    "packages": [
+      {
+        "name": "Azure.Core",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.38.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.38.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Azure.Identity",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.11.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.11.4",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "FluentValidation",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "12.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "12.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+        "versions": [
+          {
+            "version": "8.0.15",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "Microsoft.Bcl.AsyncInterfaces",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.1.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.1.1",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Bcl.Cryptography",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Data.SqlClient",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.1",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Data.SqlClient.SNI.runtime",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.2",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Analyzers",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.Relational",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.EntityFrameworkCore.SqlServer",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "10.0.16",
+        "isCompatible": true,
+        "description": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": false
+          }
+        ],
+        "upgrade": {
+          "newVersion": "10.0.16"
+        }
+      },
+      {
+        "name": "Microsoft.Extensions.ApiDescription.Server",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.5",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.5",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Caching.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Caching.Memory",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Configuration.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Logging.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Options",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Extensions.Primitives",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Identity.Client",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.61.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.61.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.Identity.Client.Extensions.Msal",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.61.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.61.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Abstractions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.JsonWebTokens",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Logging",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Protocols",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.IdentityModel.Tokens",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.OpenApi",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.2.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.2.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Microsoft.SqlServer.Server",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Serilog",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.3.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.3.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Serilog.Sinks.Console",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Serilog.Sinks.File",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.4.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.4.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore.Swagger",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.4.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.4.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore.SwaggerGen",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.4.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.4.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "Swashbuckle.AspNetCore.SwaggerUI",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "6.4.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "6.4.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.ClientModel",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Configuration.ConfigurationManager",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.DiagnosticSource",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Diagnostics.EventLog",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Formats.Asn1",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IdentityModel.Tokens.Jwt",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "7.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "7.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.IO.Pipelines",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.4",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Memory.Data",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "1.0.2",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "1.0.2",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Numerics.Vectors",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.Pkcs",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.1",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.1",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Security.Cryptography.ProtectedData",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "8.0.0",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "8.0.0",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Encodings.Web",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Text.Json",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "9.0.3",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "9.0.3",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      },
+      {
+        "name": "System.Threading.Tasks.Extensions",
+        "totalProjectCount": 1,
+        "distinctVersionCount": 1,
+        "recommendedVersion": "4.5.4",
+        "isCompatible": true,
+        "description": "",
+        "versions": [
+          {
+            "version": "4.5.4",
+            "projects": [
+              "RoofStockBackend"
+            ],
+            "isRecommended": true
+          }
+        ]
+      }
+    ]
+  },
+  "projects": [
+    {
+      "name": "RoofStockBackend",
+      "path": "RoofStockBackend.csproj",
+      "isSdk": true,
+      "currentFrameworks": [
+        "net8.0"
+      ],
+      "targetFramework": "net10.0",
+      "dependencies": {
+        "packages": [
+          {
+            "name": "Azure.Core",
+            "version": "1.38.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Azure.Core"
+            ]
+          },
+          {
+            "name": "Azure.Identity",
+            "version": "1.11.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity"
+            ]
+          },
+          {
+            "name": "FluentValidation",
+            "version": "12.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.AspNetCore.Authentication.JwtBearer",
+            "version": "8.0.15",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "Microsoft.Bcl.AsyncInterfaces",
+            "version": "1.1.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Azure.Core \u003E Microsoft.Bcl.AsyncInterfaces"
+            ]
+          },
+          {
+            "name": "Microsoft.Bcl.Cryptography",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Bcl.Cryptography"
+            ]
+          },
+          {
+            "name": "Microsoft.Data.SqlClient",
+            "version": "6.0.1",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Microsoft.Data.SqlClient.SNI.runtime",
+            "version": "6.0.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Data.SqlClient.SNI.runtime"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore",
+            "version": "9.0.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Abstractions",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Analyzers",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.EntityFrameworkCore.Analyzers"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.Relational",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.SqlServer \u003E Microsoft.EntityFrameworkCore.Relational"
+            ]
+          },
+          {
+            "name": "Microsoft.EntityFrameworkCore.SqlServer",
+            "version": "9.0.3",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "Recomenda-se a atualiza\u00E7\u00E3o do pacote NuGet",
+            "compatibility": "valid",
+            "recommendedVersion": "10.0.16",
+            "upgrade": {
+              "newVersion": "10.0.16"
+            }
+          },
+          {
+            "name": "Microsoft.Extensions.ApiDescription.Server",
+            "version": "6.0.5",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Microsoft.Extensions.ApiDescription.Server"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Caching.Abstractions",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Caching.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Caching.Memory",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Extensions.Caching.Memory"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Configuration.Abstractions",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.SqlServer \u003E Microsoft.Extensions.Configuration.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Logging \u003E Microsoft.Extensions.DependencyInjection"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.DependencyInjection.Abstractions",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.DependencyInjection.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore \u003E Microsoft.Extensions.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Logging.Abstractions",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Logging.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Options",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Options"
+            ]
+          },
+          {
+            "name": "Microsoft.Extensions.Primitives",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.Extensions.Caching.Memory \u003E Microsoft.Extensions.Primitives"
+            ]
+          },
+          {
+            "name": "Microsoft.Identity.Client",
+            "version": "4.61.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Microsoft.Identity.Client"
+            ]
+          },
+          {
+            "name": "Microsoft.Identity.Client.Extensions.Msal",
+            "version": "4.61.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Microsoft.Identity.Client.Extensions.Msal"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Abstractions",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Microsoft.Identity.Client \u003E Microsoft.IdentityModel.Abstractions"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.JsonWebTokens",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.IdentityModel.JsonWebTokens"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Logging",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.IdentityModel.JsonWebTokens \u003E Microsoft.IdentityModel.Tokens \u003E Microsoft.IdentityModel.Logging"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E Microsoft.IdentityModel.Protocols"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Protocols.OpenIdConnect",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect"
+            ]
+          },
+          {
+            "name": "Microsoft.IdentityModel.Tokens",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.IdentityModel.JsonWebTokens \u003E Microsoft.IdentityModel.Tokens"
+            ]
+          },
+          {
+            "name": "Microsoft.OpenApi",
+            "version": "1.2.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.Swagger \u003E Microsoft.OpenApi"
+            ]
+          },
+          {
+            "name": "Microsoft.SqlServer.Server",
+            "version": "1.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Microsoft.SqlServer.Server"
+            ]
+          },
+          {
+            "name": "Serilog",
+            "version": "4.3.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Serilog.Sinks.Console",
+            "version": "6.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Serilog.Sinks.File",
+            "version": "7.0.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Swashbuckle.AspNetCore",
+            "version": "6.4.0",
+            "isTransitive": false,
+            "isGlobal": false,
+            "isImplicit": false,
+            "definedIn": [
+              {
+                "path": "RoofStockBackend.csproj"
+              }
+            ],
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": ""
+          },
+          {
+            "name": "Swashbuckle.AspNetCore.Swagger",
+            "version": "6.4.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.Swagger"
+            ]
+          },
+          {
+            "name": "Swashbuckle.AspNetCore.SwaggerGen",
+            "version": "6.4.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.SwaggerGen"
+            ]
+          },
+          {
+            "name": "Swashbuckle.AspNetCore.SwaggerUI",
+            "version": "6.4.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Swashbuckle.AspNetCore \u003E Swashbuckle.AspNetCore.SwaggerUI"
+            ]
+          },
+          {
+            "name": "System.ClientModel",
+            "version": "1.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Azure.Core \u003E System.ClientModel"
+            ]
+          },
+          {
+            "name": "System.Configuration.ConfigurationManager",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E System.Configuration.ConfigurationManager"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.DiagnosticSource",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Azure.Core \u003E System.Diagnostics.DiagnosticSource"
+            ]
+          },
+          {
+            "name": "System.Diagnostics.EventLog",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E System.Configuration.ConfigurationManager \u003E System.Diagnostics.EventLog"
+            ]
+          },
+          {
+            "name": "System.Formats.Asn1",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.SqlServer \u003E System.Formats.Asn1"
+            ]
+          },
+          {
+            "name": "System.IdentityModel.Tokens.Jwt",
+            "version": "7.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.AspNetCore.Authentication.JwtBearer \u003E Microsoft.IdentityModel.Protocols.OpenIdConnect \u003E System.IdentityModel.Tokens.Jwt"
+            ]
+          },
+          {
+            "name": "System.IO.Pipelines",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.SqlServer \u003E System.Text.Json \u003E System.IO.Pipelines"
+            ]
+          },
+          {
+            "name": "System.Memory",
+            "version": "4.5.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E System.Memory"
+            ]
+          },
+          {
+            "name": "System.Memory.Data",
+            "version": "1.0.2",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Azure.Core \u003E System.Memory.Data"
+            ]
+          },
+          {
+            "name": "System.Numerics.Vectors",
+            "version": "4.5.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E Azure.Core \u003E System.Numerics.Vectors"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.Pkcs",
+            "version": "8.0.1",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E System.Security.Cryptography.Pkcs"
+            ]
+          },
+          {
+            "name": "System.Security.Cryptography.ProtectedData",
+            "version": "8.0.0",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E System.Security.Cryptography.ProtectedData"
+            ]
+          },
+          {
+            "name": "System.Text.Encodings.Web",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.SqlServer \u003E System.Text.Json \u003E System.Text.Encodings.Web"
+            ]
+          },
+          {
+            "name": "System.Text.Json",
+            "version": "9.0.3",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.EntityFrameworkCore.SqlServer \u003E System.Text.Json"
+            ]
+          },
+          {
+            "name": "System.Threading.Tasks.Extensions",
+            "version": "4.5.4",
+            "isTransitive": true,
+            "isGlobal": false,
+            "isImplicit": false,
+            "description": "",
+            "compatibility": "valid",
+            "recommendedVersion": "",
+            "transitiveChain": [
+              "Microsoft.Data.SqlClient \u003E Azure.Identity \u003E System.Threading.Tasks.Extensions"
+            ]
+          }
+        ],
+        "assemblies": [],
+        "projectReferences": [],
+        "frameworkReferences": []
+      },
+      "imports": [
+        {
+          "path": "RoofStockBackend.csproj.user",
+          "isLocal": true
+        }
+      ]
+    }
+  ]
+}

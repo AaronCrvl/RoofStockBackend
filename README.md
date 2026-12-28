@@ -28,6 +28,11 @@ O projeto segue uma arquitetura em camadas, onde cada camada possui uma responsa
 - Repositório (Repositório): Realiza operações de leitura e escrita no banco de dados, abstraindo a camada de persistência.
 - Contexto (Contexto): Gerencia a interação com o banco de dados utilizando o Entity Framework Core.
 
+### 🧪 Testes
+Testes unitários com xUnit e FluentValidation.TestHelper no projeto `RoofStockBackend.Tests`, começando pela validação dos itens de movimentação de estoque (item válido, quantidade zerada e cortesias acima da quantidade). Para rodar: `dotnet test`.
+
+![Testes do item de movimentação passando](assets/testes/testes-item-movimentacao.png)
+
 ###  ⚙️ Setup e Instalação
 Pré-requisitos
 - .NET SDK versão 6.0 ou superior.
